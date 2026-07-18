@@ -1,0 +1,9 @@
+# Ignore CMake build outputs and vcpkg dependencies
+out/
+.vs/
+vcpkg_installed/
+
+# Ignore MSVC compiler artifacts
+*.obj
+*.exe
+*.pdb
